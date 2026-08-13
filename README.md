@@ -1,0 +1,2 @@
+A hardware implementation of a sequential binary partial sum multiplier on FPGA. This design separates the system into a data path (using 3 PISO shift registers and a 4-bit adder) and a control unit designed via an Algorithmic State Machine (ASM) chart.
+The system clock is divided down to a slow 1 Hz frequency. This slow clock lets you watch the step-by-step register shifts, partial sum additions, and state transitions in real time using LEDs on an FPGA development board.
